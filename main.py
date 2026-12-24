@@ -1,6 +1,6 @@
 import os
 
-MESSAGE = "My GPS rerouted me through a traffic jam that turned out to be a funeral procession."
+MESSAGE = "My GPS rerouted me through a traffic jam that turned out to be a funeral procession, so I stayed out of respect."
 
 def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
