@@ -1,6 +1,6 @@
 import os
 
-MESSAGE = "Sorry — my alarm app updated overnight and quietly turned off all my alarms."
+MESSAGE = "My GPS rerouted me through a traffic jam that turned out to be a funeral procession."
 
 def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
